@@ -1,0 +1,84 @@
+{
+  "product": "ai-org-studio",
+  "updated": "2026-11-26",
+  "note": "Written by AI Org Studio (Team table). The AI Org router may read this to pick each agent's model.",
+  "agents": [
+    {
+      "agent": "arjun-cpto",
+      "name": "Arjun",
+      "model": "claude:opus",
+      "backup": "codex:default",
+      "why": "Best for thinking and coding."
+    },
+    {
+      "agent": "dev-coder",
+      "name": "Dev",
+      "model": "claude:sonnet",
+      "backup": "claude:opus",
+      "why": "Best for coding and using tools."
+    },
+    {
+      "agent": "iris-design",
+      "name": "Iris",
+      "model": "claude:opus",
+      "backup": "claude:sonnet",
+      "why": "Best for writing and product sense."
+    },
+    {
+      "agent": "kiran-pjm-a",
+      "name": "Kiran",
+      "model": "free:nemotron",
+      "backup": "claude:haiku",
+      "why": "Best for speed and writing."
+    },
+    {
+      "agent": "leela-pjm-b",
+      "name": "Leela",
+      "model": "free:nemotron",
+      "backup": "claude:haiku",
+      "why": "Best for speed and writing."
+    },
+    {
+      "agent": "maya-ai-pm",
+      "name": "Maya",
+      "model": "claude:opus",
+      "backup": "codex:default",
+      "why": "Best for thinking and writing."
+    },
+    {
+      "agent": "quinn-qa",
+      "name": "Quinn",
+      "model": "codex:default",
+      "backup": "free:mistral",
+      "why": "Best for careful review and coding; a different model from the builder, so it does not share its blind spots."
+    },
+    {
+      "agent": "ravi-integration",
+      "name": "Ravi",
+      "model": "claude:opus",
+      "backup": "claude:sonnet",
+      "why": "Best for coding and using tools."
+    },
+    {
+      "agent": "rex-reviewer",
+      "name": "Rex",
+      "model": "codex:default",
+      "backup": "free:mistral",
+      "why": "Best for careful review and thinking; a different model from the builder, so it does not share its blind spots."
+    },
+    {
+      "agent": "sam-release",
+      "name": "Sam",
+      "model": "free:nemotron",
+      "backup": "claude:sonnet",
+      "why": "Best for speed and using tools."
+    },
+    {
+      "agent": "tara-database",
+      "name": "Tara",
+      "model": "claude:opus",
+      "backup": "codex:default",
+      "why": "Best for coding and thinking."
+    }
+  ]
+}

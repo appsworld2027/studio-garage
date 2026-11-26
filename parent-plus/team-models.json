@@ -27,15 +27,15 @@
     {
       "agent": "kiran-pjm-a",
       "name": "Kiran",
-      "model": "claude:haiku",
-      "backup": "claude:sonnet",
+      "model": "free:nemotron",
+      "backup": "claude:haiku",
       "why": "Best for speed and writing."
     },
     {
       "agent": "leela-pjm-b",
       "name": "Leela",
-      "model": "claude:haiku",
-      "backup": "claude:sonnet",
+      "model": "free:nemotron",
+      "backup": "claude:haiku",
       "why": "Best for speed and writing."
     },
     {
@@ -49,7 +49,7 @@
       "agent": "quinn-qa",
       "name": "Quinn",
       "model": "codex:default",
-      "backup": "claude:haiku",
+      "backup": "free:mistral",
       "why": "Best for careful review and coding; a different model from the builder, so it does not share its blind spots."
     },
     {
@@ -63,14 +63,14 @@
       "agent": "rex-reviewer",
       "name": "Rex",
       "model": "codex:default",
-      "backup": "claude:haiku",
+      "backup": "free:mistral",
       "why": "Best for careful review and thinking; a different model from the builder, so it does not share its blind spots."
     },
     {
       "agent": "sam-release",
       "name": "Sam",
-      "model": "claude:sonnet",
-      "backup": "claude:haiku",
+      "model": "free:nemotron",
+      "backup": "claude:sonnet",
       "why": "Best for speed and using tools."
     },
     {

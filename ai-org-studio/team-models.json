@@ -6,16 +6,16 @@
     {
       "agent": "arjun-cpto",
       "name": "Arjun",
-      "model": "claude:opus",
-      "backup": "codex:default",
-      "why": "Best for thinking and coding."
+      "model": "free:nemotron",
+      "backup": null,
+      "why": "Your choice."
     },
     {
       "agent": "dev-coder",
       "name": "Dev",
-      "model": "claude:sonnet",
-      "backup": "claude:opus",
-      "why": "Best for coding and using tools."
+      "model": "free:nemotron",
+      "backup": null,
+      "why": "Your choice."
     },
     {
       "agent": "iris-design",
@@ -49,7 +49,7 @@
       "agent": "quinn-qa",
       "name": "Quinn",
       "model": "codex:default",
-      "backup": "free:mistral",
+      "backup": "claude:sonnet",
       "why": "Best for careful review and coding; a different model from the builder, so it does not share its blind spots."
     },
     {

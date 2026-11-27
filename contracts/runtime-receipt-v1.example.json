@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "repository": "example/fictional-org",
+  "issue": 3,
+  "state": "completed",
+  "stage": "ai:discovery",
+  "runId": 123,
+  "attempt": 1,
+  "mode": "readonly",
+  "receiptId": 456,
+  "at": "2026-01-01T00:00:00Z",
+  "runUrl": "https://github.com/example/fictional-org/actions/runs/123",
+  "runStatus": "completed",
+  "runConclusion": "success",
+  "attemptVerified": true
+}
